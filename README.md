@@ -40,8 +40,8 @@ Desenvolvedor Python. Trabalho com IA, backend e dados na **Fiboo**, uma platafo
 ### Atividade no GitHub
 
 <p>
-  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/master/generated/overview.svg" alt="Visão geral das contribuições" />
-  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/master/generated/languages.svg" alt="Linguagens usadas" />
+  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/generated/overview.svg" alt="Visão geral das contribuições" />
+  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/generated/languages.svg" alt="Linguagens usadas" />
 </p>
 
 <img height="165" src="https://streak-stats.demolab.com?user=Bot-e-lho&hide_border=true&theme=transparent&locale=pt_BR" alt="Sequência de contribuições" />
