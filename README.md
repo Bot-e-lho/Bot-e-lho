@@ -1,6 +1,6 @@
 🇧🇷 Português · 🇺🇸 [English](README.en.md)
 
-## Oi, eu sou o Miguel 👋
+## Hello Word 👋
 
 Desenvolvedor Python. Trabalho com IA, backend e dados na **Fiboo**, uma plataforma de matemática para crianças, onde criei a correção automática de exercícios escritos à mão com LLM e o pipeline de dados por trás dos nossos dashboards. Antes disso, passei quase dois anos na UFPel pesquisando deep learning aplicado a exames de ressonância.
 
@@ -40,11 +40,11 @@ Desenvolvedor Python. Trabalho com IA, backend e dados na **Fiboo**, uma platafo
 ### Atividade no GitHub
 
 <p>
-  <img height="165" src="https://streak-stats.demolab.com?user=Bot-e-lho&hide_border=true&theme=transparent&locale=pt_BR" alt="Sequência de contribuições" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bot-e-lho&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/master/generated/overview.svg" alt="Visão geral das contribuições" />
+  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/master/generated/languages.svg" alt="Linguagens usadas" />
 </p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bot-e-lho&hide_border=true&bg_color=00000000&color=7c8db5&line=5a46d6&point=5a46d6&area=true" alt="Atividade de contribuições" />
+<img height="165" src="https://streak-stats.demolab.com?user=Bot-e-lho&hide_border=true&theme=transparent&locale=pt_BR" alt="Sequência de contribuições" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bot-e-lho/Bot-e-lho/output/github-snake-dark.svg" />
