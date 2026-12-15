@@ -1,6 +1,6 @@
 🇧🇷 [Português](README.md) · 🇺🇸 English
 
-## Hello world 👋
+## Hello World 👋
 
 Python developer. I work on AI, backend and data at **Fiboo**, a math learning platform for kids, where I built an LLM feature that grades handwritten exercises and the data pipeline behind our dashboards. Before that, I spent almost two years at UFPel researching deep learning on brain MRI scans.
 
@@ -40,11 +40,10 @@ Python developer. I work on AI, backend and data at **Fiboo**, a math learning p
 ### GitHub activity
 
 <p>
-  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/master/generated/overview.svg" alt="Contribution overview" />
-  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/master/generated/languages.svg" alt="Languages used" />
+  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/generated/overview.svg" alt="Contribution overview" />
+  <img height="165" src="https://raw.githubusercontent.com/Bot-e-lho/github-stats/generated/languages.svg" alt="Languages used" />
 </p>
 
-<img height="165" src="https://streak-stats.demolab.com?user=Bot-e-lho&hide_border=true&theme=transparent" alt="Contribution streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bot-e-lho/Bot-e-lho/output/github-snake-dark.svg" />
