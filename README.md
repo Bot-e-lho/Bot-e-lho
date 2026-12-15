@@ -1,54 +1,58 @@
-## Hi, I'm Miguel 👋
+🇧🇷 Português · 🇺🇸 [English](README.en.md)
 
-Python developer from Pelotas, Brazil. I work on AI, backend and data at **Fiboo**, a math learning platform for kids, where I built an LLM feature that grades handwritten exercises and the data pipeline behind our dashboards. Before that, I spent almost two years at UFPel researching deep learning on brain MRI scans.
+## Oi, eu sou o Miguel 👋
 
-🌐 **Portfolio:** [bot-e-lho.github.io](https://bot-e-lho.github.io) — jump straight to [AI](https://bot-e-lho.github.io/#ia) · [Fullstack](https://bot-e-lho.github.io/#fullstack) · [Data](https://bot-e-lho.github.io/#dados)
+Desenvolvedor Python. Trabalho com IA, backend e dados na **Fiboo**, uma plataforma de matemática para crianças, onde criei a correção automática de exercícios escritos à mão com LLM e o pipeline de dados por trás dos nossos dashboards. Antes disso, passei quase dois anos na UFPel pesquisando deep learning aplicado a exames de ressonância.
 
-### What I work with
+<!-- 🌐 **Portfólio:** [bot-e-lho.github.io](https://bot-e-lho.github.io) — direto para [IA](https://bot-e-lho.github.io/#ia) · [Fullstack](https://bot-e-lho.github.io/#fullstack) · [Dados](https://bot-e-lho.github.io/#dados) -->
+
+### Com o que eu trabalho
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,django,fastapi,pytorch,postgres,redis,react,ts,docker,linux,githubactions,aws&perline=12" alt="Python, Django, FastAPI, PyTorch, PostgreSQL, Redis, React, TypeScript, Docker, Linux, GitHub Actions, AWS" />
 </p>
 
 <details>
-<summary><b>🧠 AI</b> — LLMs in production, RAG, computer vision, deep learning on medical imaging</summary>
+<summary><b>🧠 IA</b> — LLMs em produção, RAG, visão computacional, deep learning em imagem médica</summary>
 <br>
 
-- Multimodal LLM grading children's handwritten math at Fiboo (async processing, cost tracking)
-- ResNet-18 on brain MRI to estimate brain age as an Alzheimer's biomarker — paper under submission
-- [brain-age-meta-analysis](https://github.com/Bot-e-lho/brain-age-meta-analysis): meta-analysis of brain age in psychiatric disorders (R, Python)
+- LLM multimodal que corrige exercícios de matemática escritos à mão na Fiboo (processamento assíncrono e acompanhamento de custo)
+- ResNet-18 em ressonância magnética para estimar a idade cerebral como biomarcador de Alzheimer — artigo em submissão
+- [brain-age-meta-analysis](https://github.com/Bot-e-lho/brain-age-meta-analysis): meta-análise de idade cerebral em transtornos psiquiátricos (R, Python)
 </details>
 
 <details>
-<summary><b>⚙️ Backend & fullstack</b> — Django REST Framework, FastAPI, React, Docker, CI/CD</summary>
+<summary><b>⚙️ Backend e fullstack</b> — Django REST Framework, FastAPI, React, Docker, CI/CD</summary>
 <br>
 
-- Platform API with Django REST Framework, JWT, Celery and Redis
-- BI app (FastAPI + React) deployed on a Linux VPS with Docker, automatic HTTPS and GitHub Actions
+- API da plataforma com Django REST Framework, JWT, Celery e Redis
+- Aplicação de BI (FastAPI + React) em produção numa VPS Linux, com Docker, HTTPS automático e GitHub Actions
 </details>
 
 <details>
-<summary><b>📊 Data</b> — ETL pipelines, SQL analytics, KPI dashboards</summary>
+<summary><b>📊 Dados</b> — pipelines de ETL, SQL analítico, dashboards de KPIs</summary>
 <br>
 
-- ETL with record deduplication by fuzzy matching
-- SQL analytics layer (PostgreSQL) feeding dashboards and Power BI reports
+- ETL com deduplicação de registros por fuzzy matching
+- Camada analítica em SQL (PostgreSQL) que alimenta dashboards e relatórios no Power BI
 </details>
 
-### GitHub activity
+### Atividade no GitHub
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bot-e-lho&show_icons=true&hide_border=true&include_all_commits=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bot-e-lho&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Bot-e-lho&hide_border=true&theme=transparent&locale=pt_BR" alt="Sequência de contribuições" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bot-e-lho&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas" />
 </p>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bot-e-lho&hide_border=true&bg_color=00000000&color=7c8db5&line=5a46d6&point=5a46d6&area=true" alt="Atividade de contribuições" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bot-e-lho/Bot-e-lho/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Bot-e-lho/Bot-e-lho/output/github-snake.svg" alt="Snake eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/Bot-e-lho/Bot-e-lho/output/github-snake.svg" alt="Cobrinha comendo meu gráfico de contribuições" />
 </picture>
 
-### Contact
+### Contato
 
 [LinkedIn](https://linkedin.com/in/miguel-botelho-07b1a5301) · [miguelbotelho.dev@gmail.com](mailto:miguelbotelho.dev@gmail.com) · Discord `.botlane`
 
-![Profile views](https://komarev.com/ghpvc/?username=Bot-e-lho&color=blue)
+![Visitas](https://komarev.com/ghpvc/?username=Bot-e-lho&color=blue)
